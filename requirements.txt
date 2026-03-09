@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-ollama
+chromadb
+pypdf python-docx
+sentence-transformers
+python-dotenv
+ipykernel

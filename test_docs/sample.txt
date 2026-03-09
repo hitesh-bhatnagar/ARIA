@@ -1,0 +1,1 @@
+Artificial Intelligence is transforming healthcare by enabling faster diagnosis. Machine Learning models can detect cancer in medical images with 95% accuracy. Deep learning has revolutionized natural language processing.
