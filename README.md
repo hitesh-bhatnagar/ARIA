@@ -11,7 +11,7 @@
 -  One-command Docker setup
 
 ## Architecture
-[diagram here]
+Coming Soon
 
 ## Quick Start
 git clone ...
@@ -32,7 +32,11 @@ docker-compose up
 Each phase = one **GitHub Release** with a tag. This shows momentum.
 ```
 v0.1.0 — RAG Engine (Phase 1) ✅
+
 v0.2.0 — Multi-Agent System (Phase 2)
+
 v0.3.0 — Hallucination Detection (Phase 3)
+
 v0.4.0 — Fine-tuned Model (Phase 4)
+
 v1.0.0 — Full ARIA Launch
